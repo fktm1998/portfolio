@@ -107,4 +107,9 @@
   .card-dir-down {
     bottom: -51px;
   }
+  .card-hover {
+    &:hover {
+      transform: none;
+    }
+  }
 }
