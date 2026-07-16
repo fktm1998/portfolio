@@ -1,15 +1,13 @@
 export const mainData = {
   common: {
-    siteName: "SiiD Webサイト",
+    siteName: "絵しりとりの記録",
   },
   index: {
-    title: "Index Page",
-    desc: "This is the index page.",
-    keywords: "index, home, main",
+    title: "絵しりとりの記録",
+    desc: "会社のみんなで遊んだ絵しりとりの記録です。",
   },
-  about: {
-    title: "About Page",
-    desc: "This is the about page.",
-    keywords: "about, us",
-  },
+  technology: {
+    title: "使用技術",
+    desc: "使用技術について記載したページです。",
+  }
 };

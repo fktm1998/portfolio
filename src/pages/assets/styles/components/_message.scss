@@ -1,0 +1,24 @@
+@use "../const" as cn;
+
+.message {
+  padding: 90px 120px 60px;
+  margin: 0 0 -45px;
+  color: #fff;
+  background: cn.$color-core;
+}
+.message-desc {
+  font-size: 24px;
+  text-align: center;
+  line-height: 2;
+  margin-top: 60px;
+}
+
+@media screen and (max-width: cn.$bp-sm) {
+  .message {
+    padding: 40px 20px 40px;
+  }
+  .message-desc {
+    font-size: 18px;
+    margin-top: 50px;
+  }
+}

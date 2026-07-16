@@ -1,1 +1,5 @@
-console.log("Hello from index.js!");
+import { scrollAnimation } from "./modules/scrollAnimation";
+import { flipAnimation } from "./modules/flipAnimation";
+
+scrollAnimation();
+flipAnimation();

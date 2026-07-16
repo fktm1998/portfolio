@@ -1,0 +1,110 @@
+@use "../const" as cn;
+
+.card {
+  margin: 0 15px 0;
+  position: relative;
+  color: cn.$color-main;
+  text-align: center;
+  height: 100%;
+  perspective: 1000px;
+}
+.card-hover {
+  transition: transform .2s ease, box-shadow .2s ease;
+  &:hover {
+    transform: translateY(-8px);
+  }
+}
+.card-inner {
+  background: #fff;
+  box-shadow: 0px 0px 44px 0px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .6s;
+  &.is-flipped {
+    transform: rotateY(180deg);
+  }
+}
+.card-headline {
+  font-weight: bold;
+  font-size: 22px;
+  letter-spacing: .15em;
+  margin-bottom: 23px;
+  position: relative;
+  height: 75px;
+}
+.card-img {
+  width: 100%;
+  aspect-ratio: 100 / 90;
+  background: cn.$color-img-bg;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: auto;
+  > img {
+    width: 100%;
+    height: auto;
+  }
+}
+.card-dir-right {
+  position: absolute;
+  top: 50%;
+  right: -51px;
+  transform: translateY(-50%);
+  font-size: 48px;
+  font-weight: bold;
+}
+.card-dir-left {
+  position: absolute;
+  top: 50%;
+  left: -51px;
+  transform: translateY(-50%);
+  font-size: 48px;
+  font-weight: bold;
+}
+.card-dir-down {
+  position: absolute;
+  left: 50%;
+  bottom: -61px;
+  transform: translateX(-50%);
+  font-size: 48px;
+  font-weight: bold;
+}
+.card-front,
+.card-back {
+  padding: 50px 16px 32px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  backface-visibility: hidden;
+}
+.card-back {
+  position: absolute;
+  inset: 0;
+  transform: rotateY(180deg);
+}
+
+@media screen and (max-width: cn.$bp-sm) {
+  .card {
+    padding: 20px;
+  }
+  .card-headline {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  .card-dir-right{
+    left: 50%;
+    top: auto;
+    bottom: -55px;
+    transform: translateX(-50%) rotate(90deg);
+  }
+  .card-dir-left {
+    left: 50%;
+    top: auto;
+    bottom: -55px;
+    transform: translateX(-50%) rotate(-90deg);
+  }
+  .card-dir-down {
+    bottom: -51px;
+  }
+}

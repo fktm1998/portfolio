@@ -1,0 +1,45 @@
+<% const head = {
+  title: technology.title,
+  desc: technology.desc
+};%>
+<%- include('../modules/meta/_head.html', head) %>
+<%- include('../modules/layout/_header.html', {
+  isTop: false
+}) %>
+<%- include('../modules/components/_sub-hero.html') %>
+
+<main>
+  <div class="technology">
+    <section>
+      <h1>使用技術</h1>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Sass</li>
+        <li>EJS</li>
+      </ul>
+    </section>
+
+    <section>
+      <h1>開発ツール</h1>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Node.js</li>
+        <li>npm</li>
+        <li>Vite</li>
+      </ul>
+    </section>
+
+    <section>
+      <h1>バージョン管理</h1>
+      <ul>
+        <li>Git</li>
+        <li>GitHub</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<%- include('../modules/layout/_footer.html') %>
+<%- include('../modules/meta/_foot.html') %>

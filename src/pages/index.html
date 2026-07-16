@@ -1,8 +1,19 @@
-<% const head = { title: index.title, disc: index.desc, };%> <%-
-include('../modules/meta/_head.html', head) %> <%-
-include('../modules/layout/_header.html') %>
+<% const head = {
+  title: index.title,
+  desc: index.desc
+};%>
+<%- include('../modules/meta/_head.html', head) %>
+<%- include('../modules/layout/_header.html', {
+  isTop: true
+}) %>
+<%- include('../modules/components/_hero.html') %>
 
-<main>Hello world</main>
+<main>
+  <%- include('../modules/components/_about.html') %>
+  <%- include('../modules/components/_gallery.html') %>
+  <%- include('../modules/components/_message.html') %>
+</main>
 
+<%- include('../modules/layout/_footer.html') %>
 <script type="module" src="/assets/scripts/index.js"></script>
 <%- include('../modules/meta/_foot.html') %>

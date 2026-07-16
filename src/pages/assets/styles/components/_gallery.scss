@@ -1,0 +1,52 @@
+@use "../const" as cn;
+
+.gallery {
+  padding: 90px 40px;
+}
+.gallery-list {
+  display: flex;
+  justify-content: center;
+  margin: 40px -12px -12px;
+  width: 100%;
+  &:nth-child(odd) {
+    flex-direction: row-reverse;
+  }
+}
+.gallery-item {
+  margin: 12px;
+  width: 25%;
+}
+.gallery-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 48px;
+  color: cn.$color-main;
+}
+.gallery-arrow-down {
+  text-align: right;
+  font-size: 48px;
+  color: cn.$color-main;
+}
+
+@media screen and (max-width: cn.$bp-sm) {
+  .gallery {
+    padding: 0;
+    margin: 30px 25px 40px;
+  }
+  .gallery-list {
+    margin: 20px 0 0;
+    flex-direction: column;
+    align-items: center;
+    &:nth-child(odd) {
+      flex-direction: column;
+    }
+  }
+  .gallery-item {
+    width: 100%;
+    margin-bottom: 20px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

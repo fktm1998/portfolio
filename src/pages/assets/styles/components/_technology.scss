@@ -1,0 +1,36 @@
+@use "../const" as cn;
+
+.technology {
+  padding: 0 120px 120px;
+  max-width: 700px;
+  margin: 0 auto;
+  section {
+    font-size: 16px;
+    color: cn.$color-main;
+    margin-bottom: 60px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  ul {
+    > li {
+      list-style: disc;
+      margin-left: 1.35em;
+    }
+  }
+}
+
+@media screen and (max-width: cn.$bp-sm) {
+  .technology {
+    margin-bottom: 5px;
+
+    section {
+      margin-bottom: 40px;
+    }
+  }
+}

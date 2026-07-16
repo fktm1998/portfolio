@@ -1,0 +1,45 @@
+@use "../const" as cn;
+
+.about {
+  padding: 90px 160px 30px;
+  border-radius: 20px;
+  margin: 16px;
+  color: #fff;
+  background: cn.$color-core;
+  position: relative;
+  overflow: hidden;
+}
+.about-container {
+  margin-bottom: 60px;
+}
+.about-desc {
+  margin: 80px 0;
+  text-align: center;
+  p {
+    font-size: 24px;
+    line-height: 2;
+    letter-spacing: .25em;
+    margin-top: 0;
+    margin-bottom: 5px;
+  }
+}
+
+@media screen and (max-width: cn.$bp-sm) {
+  .about {
+    padding: 30px 20px 20px;
+    margin: 0 20px 80px;
+  }
+  .about-container {
+    margin-bottom: 70px;
+  }
+  .about-desc {
+    margin: -20px 0 40px;
+    > p {
+      font-size: 14px;
+      margin-bottom: 17px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}

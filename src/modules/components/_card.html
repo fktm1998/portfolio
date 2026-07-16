@@ -1,0 +1,31 @@
+<article class="card">
+  <div class="card-hover">
+    <div class="card-inner js-flip-animation">
+      <div class="card-front">
+        <h1 class="card-headline">？</h1>
+        <div class="card-img">
+          <img src="<%= image %>" alt="<%= answer %>">
+        </div>
+      </div>
+      <div class="card-back">
+        <h1 class="card-headline"><%= answer %></h1>
+        <div class="card-img">
+          <img src="<%= image %>" alt="<%= answer %>">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <span class="card-dir-<%= direction %>">
+    <% if(direction==="right") { %>
+      →
+    <% } %>
+    <% if(direction==="left") { %>
+      ←
+    <% } %>
+    <% if(direction==="down") { %>
+      ↓
+    <% } %>
+  </span>
+</article>

@@ -7,7 +7,17 @@
 @use "layout/footer";
 
 // components
-@use "components/test";
+@use "components/nav";
+@use "components/hero";
+@use "components/headline";
+@use "components/card";
+@use "components/trigger";
+@use "components/sub-hero";
+@use "components/technology";
+
+@use "components/about";
+@use "components/gallery";
+@use "components/message";
 
 // utilities
 @use "utilities/utilities";
